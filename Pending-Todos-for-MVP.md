@@ -1,0 +1,6 @@
+Guide verification system
+Guide Booking - both frontend and backend
+Payment system
+Dashboard for both tourists and guides
+Blogs
+Chat system
