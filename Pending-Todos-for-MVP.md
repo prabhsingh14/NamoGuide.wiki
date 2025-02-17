@@ -4,3 +4,4 @@
 * Dashboard for both tourists and guides
 * Blogs
 * Chat system
+* OAuth login using google and facebook
