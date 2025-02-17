@@ -5,3 +5,4 @@
 * Blogs
 * Chat system
 * OAuth login using google and facebook
+* Open and Closed routes setup
