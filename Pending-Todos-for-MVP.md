@@ -6,3 +6,4 @@
 * Open and Closed routes setup
 * Guide onboarding will be through social media for now.
 * Integrate both frontend and backend, solve errors, test and deploy.
+* Images to be shifted to cloud storage from assets folder.
