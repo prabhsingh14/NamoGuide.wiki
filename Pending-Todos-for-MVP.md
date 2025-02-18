@@ -1,8 +1,7 @@
-* Guide verification system
+* Guide verification - manually
 * Guide Booking - both frontend and backend
 * Payment system
-* Dashboard for both tourists and guides
-* Blogs
-* Chat system
+* Dashboard for tourists
 * OAuth login using google and facebook
 * Open and Closed routes setup
+* Guide onboarding will be through social media for now.
