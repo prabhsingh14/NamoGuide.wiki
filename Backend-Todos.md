@@ -1,5 +1,5 @@
 * OAuth (Login using Google and Facebook)
-* Profile management for both tourists and guides
+* Profile management for guides
 * Guide verification system
 * RABC
 * CRUD for guides
