@@ -3,7 +3,6 @@
 * Showing upcoming and past bookings - need to make it work by both tourists and guides
 * Guide verification system
 * RABC
-* CRUD for guides
 * Availability management
 * Booking confirmation and notifications
 * Guide searching for tourists
