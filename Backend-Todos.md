@@ -1,8 +1,6 @@
 * OAuth (Login using Google and Facebook)
-* Profile management for guides
 * Showing upcoming and past bookings - need to make it work by both tourists and guides
 * Guide verification system
-* RABC
 * Availability management
 * Booking confirmation and notifications
 * Guide searching for tourists
