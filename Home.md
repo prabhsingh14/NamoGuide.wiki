@@ -1,1 +1,1 @@
-Welcome to the NamoGuide wiki!
+Some todos are added as a comment in some files, make sure to check them too!
