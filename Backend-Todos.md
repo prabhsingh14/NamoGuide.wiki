@@ -1,5 +1,4 @@
 * OAuth (Login using Google and Facebook)
-* Showing upcoming and past bookings - need to make it work by both tourists and guides
 * Guide verification system
 * Availability management
 * Booking confirmation and notifications
